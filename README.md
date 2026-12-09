@@ -5,4 +5,4 @@ Open the .brproject file in Bridge to see the source code, or rename the .mcpack
 Open the .mcaddon files to install them. Applying these to an existing world is perfectly fine. This project has no dependencies.
 
 Report bugs or request features in the official discord: [https://discord.gg/GqkK5bWMwD](https://discord.gg/GqkK5bWMwD)  
-For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77?sub_confirmation=1](https://youtube.com/@ItzAbil77?sub_confirmation=1)
+For more information about this project, see this YouTube channel: [https://youtube.com/@amalgam_dev?sub_confirmation=1](https://youtube.com/@amalgam-dev?sub_confirmation=1)
